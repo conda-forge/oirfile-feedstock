@@ -1,5 +1,5 @@
 {% set name = "oirfile" %}
-{% set version = "2026.12.12" %}
+{% set version = "2026.12.16" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: a9e1af62f5af140de610b04de7227856ee8b714948042a5851d532b79cf44907
+  sha256: e796312feb136f64f74487c971ee93e921526165de48ad8c58223e30aff0c6f1
 
 build:
   number: 0
